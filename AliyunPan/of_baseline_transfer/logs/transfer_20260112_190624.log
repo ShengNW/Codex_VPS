@@ -1,0 +1,147 @@
+[1] sanity check remotes...
+alist_dav:
+hifi_gd:
+[2] dest path...
+[3] preflight list source folder by folder_id (try normal first)...
+[4] start streaming copy (remote->remote, no local staging)...
+Transferred:   	   98.404 MiB / 4.210 GiB, 2%, 9.840 MiB/s, ETA 7m8s
+Checks:                 0 / 0, -, Listed 3
+Transferred:            1 / 3, 33%
+Elapsed time:        10.0s
+Transferring:
+ *                                      Code.zip:  7% /1.125Gi, 8.929Mi/s, 1m59s
+ *                                  Training.zip:  0% /3.084Gi, 3.272Mi/s, 16m1sTransferred:   	  271.654 MiB / 4.210 GiB, 6%, 13.803 MiB/s, ETA 4m52s
+Checks:                 0 / 0, -, Listed 3
+Transferred:            1 / 3, 33%
+Elapsed time:        20.0s
+Transferring:
+ *                                      Code.zip: 19% /1.125Gi, 11.647Mi/s, 1m19
+ *                                  Training.zip:  1% /3.084Gi, 3.589Mi/s, 14m25Transferred:   	  523.467 MiB / 4.210 GiB, 12%, 19.148 MiB/s, ETA 3m17s
+Checks:                 0 / 0, -, Listed 3
+Transferred:            1 / 3, 33%
+Elapsed time:        30.0s
+Transferring:
+ *                                      Code.zip: 29% /1.125Gi, 11.895Mi/s, 1m7s
+ *                                  Training.zip:  5% /3.084Gi, 7.934Mi/s, 6m15sTransferred:   	  772.623 MiB / 4.210 GiB, 18%, 21.637 MiB/s, ETA 2m43s
+Checks:                 0 / 0, -, Listed 3
+Transferred:            1 / 3, 33%
+Elapsed time:        40.0s
+Transferring:
+ *                                      Code.zip: 40% /1.125Gi, 12.308Mi/s, 55s
+ *                                  Training.zip:  9% /3.084Gi, 9.826Mi/s, 4m50sTransferred:   	 1012.498 MiB / 4.210 GiB, 23%, 22.737 MiB/s, ETA 2m25s
+Checks:                 0 / 0, -, Listed 3
+Transferred:            1 / 3, 33%
+Elapsed time:        50.0s
+Transferring:
+ *                                      Code.zip: 51% /1.125Gi, 12.252Mi/s, 45s
+ *                                  Training.zip: 13% /3.084Gi, 10.873Mi/s, 4m11Transferred:   	    1.220 GiB / 4.210 GiB, 29%, 23.192 MiB/s, ETA 2m12s
+Checks:                 0 / 0, -, Listed 3
+Transferred:            1 / 3, 33%
+Elapsed time:       1m0.0s
+Transferring:
+ *                                      Code.zip: 61% /1.125Gi, 12.158Mi/s, 36s
+ *                                  Training.zip: 17% /3.084Gi, 11.356Mi/s, 3m50Transferred:   	    1.474 GiB / 4.210 GiB, 35%, 24.493 MiB/s, ETA 1m54s
+Checks:                 0 / 0, -, Listed 3
+Transferred:            1 / 3, 33%
+Elapsed time:      1m10.0s
+Transferring:
+ *                                      Code.zip: 73% /1.125Gi, 12.450Mi/s, 24s
+ *                                  Training.zip: 21% /3.084Gi, 12.085Mi/s, 3m26Transferred:   	    1.691 GiB / 4.210 GiB, 40%, 23.378 MiB/s, ETA 1m50s
+Checks:                 0 / 0, -, Listed 3
+Transferred:            1 / 3, 33%
+Elapsed time:      1m20.0s
+Transferring:
+ *                                      Code.zip: 83% /1.125Gi, 12.315Mi/s, 15s
+ *                                  Training.zip: 24% /3.084Gi, 11.307Mi/s, 3m31Transferred:   	    1.919 GiB / 4.210 GiB, 46%, 23.314 MiB/s, ETA 1m40s
+Checks:                 0 / 0, -, Listed 3
+Transferred:            1 / 3, 33%
+Elapsed time:      1m30.0s
+Transferring:
+ *                                      Code.zip: 94% /1.125Gi, 12.640Mi/s, 4s
+ *                                  Training.zip: 27% /3.084Gi, 10.720Mi/s, 3m33Transferred:   	    2.101 GiB / 4.210 GiB, 50%, 20.710 MiB/s, ETA 1m44s
+Checks:                 0 / 0, -, Listed 3
+Transferred:            2 / 3, 67%
+Elapsed time:      1m40.0s
+Transferring:
+ *                                  Training.zip: 31% /3.084Gi, 11.711Mi/s, 3m4sTransferred:   	    2.252 GiB / 4.210 GiB, 53%, 18.412 MiB/s, ETA 1m48s
+Checks:                 0 / 0, -, Listed 3
+Transferred:            2 / 3, 67%
+Elapsed time:      1m50.0s
+Transferring:
+ *                                  Training.zip: 36% /3.084Gi, 13.447Mi/s, 2m29Transferred:   	    2.407 GiB / 4.210 GiB, 57%, 17.071 MiB/s, ETA 1m48s
+Checks:                 0 / 0, -, Listed 3
+Transferred:            2 / 3, 67%
+Elapsed time:       2m0.0s
+Transferring:
+ *                                  Training.zip: 41% /3.084Gi, 14.640Mi/s, 2m6sTransferred:   	    2.563 GiB / 4.210 GiB, 61%, 16.596 MiB/s, ETA 1m41s
+Checks:                 0 / 0, -, Listed 3
+Transferred:            2 / 3, 67%
+Elapsed time:      2m10.0s
+Transferring:
+ *                                  Training.zip: 46% /3.084Gi, 15.346Mi/s, 1m49Transferred:   	    2.714 GiB / 4.210 GiB, 64%, 16.104 MiB/s, ETA 1m35s
+Checks:                 0 / 0, -, Listed 3
+Transferred:            2 / 3, 67%
+Elapsed time:      2m20.0s
+Transferring:
+ *                                  Training.zip: 51% /3.084Gi, 15.283Mi/s, 1m40Transferred:   	    2.864 GiB / 4.210 GiB, 68%, 15.729 MiB/s, ETA 1m27s
+Checks:                 0 / 0, -, Listed 3
+Transferred:            2 / 3, 67%
+Elapsed time:      2m30.0s
+Transferring:
+ *                                  Training.zip: 56% /3.084Gi, 15.421Mi/s, 1m29Transferred:   	    3.016 GiB / 4.210 GiB, 72%, 15.623 MiB/s, ETA 1m18s
+Checks:                 0 / 0, -, Listed 3
+Transferred:            2 / 3, 67%
+Elapsed time:      2m40.0s
+Transferring:
+ *                                  Training.zip: 61% /3.084Gi, 15.359Mi/s, 1m19Transferred:   	    3.168 GiB / 4.210 GiB, 75%, 15.514 MiB/s, ETA 1m8s
+Checks:                 0 / 0, -, Listed 3
+Transferred:            2 / 3, 67%
+Elapsed time:      2m50.0s
+Transferring:
+ *                                  Training.zip: 66% /3.084Gi, 15.621Mi/s, 1m8sTransferred:   	    3.321 GiB / 4.210 GiB, 79%, 15.585 MiB/s, ETA 58s
+Checks:                 0 / 0, -, Listed 3
+Transferred:            2 / 3, 67%
+Elapsed time:       3m0.0s
+Transferring:
+ *                                  Training.zip: 71% /3.084Gi, 15.612Mi/s, 58sTransferred:   	    3.470 GiB / 4.210 GiB, 82%, 15.459 MiB/s, ETA 48s
+Checks:                 0 / 0, -, Listed 3
+Transferred:            2 / 3, 67%
+Elapsed time:      3m10.0s
+Transferring:
+ *                                  Training.zip: 76% /3.084Gi, 15.467Mi/s, 48sTransferred:   	    3.621 GiB / 4.210 GiB, 86%, 15.414 MiB/s, ETA 39s
+Checks:                 0 / 0, -, Listed 3
+Transferred:            2 / 3, 67%
+Elapsed time:      3m20.0s
+Transferring:
+ *                                  Training.zip: 80% /3.084Gi, 15.446Mi/s, 39sTransferred:   	    3.775 GiB / 4.210 GiB, 90%, 15.615 MiB/s, ETA 28s
+Checks:                 0 / 0, -, Listed 3
+Transferred:            2 / 3, 67%
+Elapsed time:      3m30.0s
+Transferring:
+ *                                  Training.zip: 85% /3.084Gi, 15.468Mi/s, 28sTransferred:   	    3.924 GiB / 4.210 GiB, 93%, 15.455 MiB/s, ETA 18s
+Checks:                 0 / 0, -, Listed 3
+Transferred:            2 / 3, 67%
+Elapsed time:      3m40.0s
+Transferring:
+ *                                  Training.zip: 90% /3.084Gi, 15.479Mi/s, 18sTransferred:   	    4.047 GiB / 4.210 GiB, 96%, 14.678 MiB/s, ETA 11s
+Checks:                 0 / 0, -, Listed 3
+Transferred:            2 / 3, 67%
+Elapsed time:      3m50.0s
+Transferring:
+ *                                  Training.zip: 94% /3.084Gi, 13.909Mi/s, 11sTransferred:   	    4.155 GiB / 4.210 GiB, 99%, 12.525 MiB/s, ETA 4s
+Checks:                 0 / 0, -, Listed 3
+Transferred:            2 / 3, 67%
+Elapsed time:       4m0.0s
+Transferring:
+ *                                  Training.zip: 98% /3.084Gi, 12.245Mi/s, 4sTransferred:   	    4.210 GiB / 4.210 GiB, 100%, 10.606 MiB/s, ETA 0s
+Checks:                 0 / 0, -, Listed 3
+Transferred:            3 / 3, 100%
+Elapsed time:       4m7.1s
+[5] verify...
+Total objects: 3
+Total size: 4.210 GiB (4519926185 Byte)
+Code.zip
+Colab.zip
+Training.zip
+[DONE] Uploaded to: alist_dav:aliyun/OpenForensics/Released_Code_ICCV2021
+LOG: /home/ubuntu/Codex/AliyunPan/of_baseline_transfer/logs/transfer_20260112_190624.log
